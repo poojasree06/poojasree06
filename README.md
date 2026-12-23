@@ -1,6 +1,6 @@
 # Hi, I'm Pooja Sree 👋
 
-I build backend systems with **Java and Spring Boot**, and practical tools with **Python**.
+I'm a **Software Engineer at Publicis Sapient** with about 2 years of experience. I build backend systems with **Java and Spring Boot**, and practical tools with **Python**.
 
 🎓 Computer Science and Engineering, **IIT Tirupati**, 2024
 
