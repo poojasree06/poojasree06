@@ -2,6 +2,10 @@
 
 I build backend systems with **Java and Spring Boot**, and practical tools with **Python**.
 
+🎓 Computer Science and Engineering, **IIT Tirupati**, 2024
+
+📫 [LinkedIn](https://www.linkedin.com/in/pooja-sree-ambati-5052bb216/) · [ambati.poojasree@gmail.com](mailto:ambati.poojasree@gmail.com)
+
 ## Projects
 
 ### [Payment event pipeline](https://github.com/poojasree06/payment-event-pipeline)
